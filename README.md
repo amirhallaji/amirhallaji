@@ -1,42 +1,21 @@
-## About me
-  
-I'm Amir.
+# Hi, I’m Amir Hallaji 👋
 
-I earned my Bachelor’s degree in Computer Engineering from Shahid Beheshti University, where I also completed a Master’s degree in Artificial Intelligence. My studies focused on deep learning, bioinformatics, and natural language processing.
+I’m an **AI Forward Deployed Engineer** on Snapp’s AI Pricing team. I previously worked as a backend developer. Today, I help the team test new pricing models on live traffic without changing the fares riders see.
 
-I work as a Backend Developer at Snapp, focusing on developing scalable software solutions. My role involves designing robust systems, optimizing code, and integrating APIs for the Pricing team.
+[Website](https://amirhallaji.com/) · [Google Scholar](https://scholar.google.com/citations?user=J-ViBUoAAAAJ&hl=en) · [Email](mailto:me@amirhallaji.com)
 
-Outside of work, I love to work on open-source projects and continuously learn about new technologies to enhance my skills.
+## What I work on
 
+- **Pricing at Snapp** — I’ve run services that handle over 400 requests per second and built infrastructure for A/B testing and shadow testing. Shadow tests let us compare a new model’s predictions with the fares our production system returns.
+- **Open datasets** — I co-founded [DataHub](https://data4all.ir), where researchers and data teams can publish, explore, and share datasets.
+- **Machine learning for drug discovery** — For my master’s in AI at Shahid Beheshti University, I studied how tightly a drug binds to a protein. We used ChemBERTa and ESM2 to predict binding strength from a molecule’s text representation and a protein’s amino acid sequence. [Read our paper in the Journal of Cheminformatics](https://link.springer.com/article/10.1186/s13321-025-01146-6).
 
-## Tools & Technlogies
+## Tools I use
 
-I work with these tools and technologies.
-
-[![](https://img.shields.io/badge/-go-blue?style=for-the-badge&logo=go)](https://go.dev/)
-![](https://img.shields.io/badge/kubernetes-326ce5.svg?&style=for-the-badge&logo=kubernetes&logoColor=white)
-![](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=Helm&labelColor=0F1689)
-![](https://img.shields.io/badge/Grafana-F2F4F9?style=for-the-badge&logo=grafana&logoColor=orange&labelColor=F2F4F9)
-![](https://img.shields.io/badge/Prometheus-000000?style=for-the-badge&logo=prometheus&labelColor=000000)
-
-![ClickHouse](https://img.shields.io/badge/ClickHouse-FFCC01?style=for-the-badge&logo=clickhouse&logoColor=white)
-![](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-![](https://img.shields.io/badge/redis-%23DD0031.svg?&style=for-the-badge&logo=redis&logoColor=white)
-![](https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white)
-
-[![](https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-![](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![](https://img.shields.io/badge/scikit_learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![](https://img.shields.io/badge/mlflow-9fc5e8?style=for-the-badge&logo=mlflow&logoColor=blue)
-
-
-<!-- [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=amirhallaji&layout=compact)](https://github.com/anuraghazra/github-readme-stats) -->
-
-## Contact Me
-
-[![](https://img.shields.io/badge/me@amirhallaji.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:me@amirhallaji.com)
-
-<!-- [![open](https://img.shields.io/badge/-amirhallaji.com-green?style=for-the-badge&logo=website)](https://amirhallaji.com) -->
+| Area | Tools |
+| --- | --- |
+| Backend and data | Go, Python, MySQL, Redis, ClickHouse |
+| Deployment and monitoring | Docker, Kubernetes, Helm, Prometheus, Grafana |
+| Machine learning | PyTorch, scikit-learn, MLflow |
 
 
