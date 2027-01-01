@@ -1,6 +1,6 @@
 # Hi, I’m Amir Hallaji 👋
 
-I’m an **AI Forward Deployed Engineer** on Snapp’s **AI Platform** team. I currently work on the **AI Pricing** project, where we’re building models to improve key business metrics. I previously worked as a backend developer.
+I’m an **AI Forward Deployed Engineer** on Snapp’s **AI** team. I currently work on the **AI Pricing** project, where we’re building models to improve key business metrics. I previously worked as a backend developer.
 
 [Website](https://amirhallaji.com/) · [Google Scholar](https://scholar.google.com/citations?user=J-ViBUoAAAAJ&hl=en) · [Email](mailto:me@amirhallaji.com)
 
