@@ -10,6 +10,13 @@ I’m an **AI Forward Deployed Engineer** on Snapp’s AI Pricing team. I previo
 - **Open datasets** — I co-founded [DataHub](https://data4all.ir), where researchers and data teams can publish, explore, and share datasets.
 - **Machine learning for drug discovery** — For my master’s in AI at Shahid Beheshti University, I studied how tightly a drug binds to a protein. We used ChemBERTa and ESM2 to predict binding strength from a molecule’s text representation and a protein’s amino acid sequence. [Read our paper in the Journal of Cheminformatics](https://link.springer.com/article/10.1186/s13321-025-01146-6).
 
+## Education
+
+I earned both degrees at **Shahid Beheshti University**, where I focused on deep learning, bioinformatics, and natural language processing.
+
+- **Master’s in Artificial Intelligence** (2022–2025)
+- **Bachelor’s in Computer Engineering** (2018–2022)
+
 ## Tools I use
 
 | Area | Tools |
