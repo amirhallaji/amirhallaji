@@ -1,12 +1,12 @@
 # Hi, I’m Amir Hallaji 👋
 
-I’m an **AI Forward Deployed Engineer** on Snapp’s AI Pricing team. I previously worked as a backend developer. Today, I help the team test new pricing models on live traffic without changing the fares riders see.
+I’m an **AI Forward Deployed Engineer** on Snapp’s **AI Platform** team. I currently work on the **AI Pricing** project, where I help test new models on live traffic without changing the fares riders see. I previously worked as a backend developer.
 
 [Website](https://amirhallaji.com/) · [Google Scholar](https://scholar.google.com/citations?user=J-ViBUoAAAAJ&hl=en) · [Email](mailto:me@amirhallaji.com)
 
 ## What I work on
 
-- **Pricing at Snapp** — I’ve run services that handle over 400 requests per second and built infrastructure for A/B testing and shadow testing. Shadow tests let us compare a new model’s predictions with the fares our production system returns.
+- **AI Pricing at Snapp** — I’ve run services that handle over 400 requests per second and built infrastructure for A/B testing and shadow testing. Shadow tests let us compare a new model’s predictions with the fares our production system returns.
 - **Open datasets** — I co-founded [DataHub](https://data4all.ir), where researchers and data teams can publish, explore, and share datasets.
 - **Machine learning for drug discovery** — For my master’s in AI at Shahid Beheshti University, I studied how tightly a drug binds to a protein. We used ChemBERTa and ESM2 to predict binding strength from a molecule’s text representation and a protein’s amino acid sequence. [Read our paper in the Journal of Cheminformatics](https://link.springer.com/article/10.1186/s13321-025-01146-6).
 
